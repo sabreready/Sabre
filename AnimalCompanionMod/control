@@ -1,0 +1,8 @@
+Package: com.yourname.animalcompanionmod
+Name: Animal Companion Mod
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Spinning items + monster spawner for Animal Companion
+Maintainer: You
+Author: You
+Section: Tweaks
